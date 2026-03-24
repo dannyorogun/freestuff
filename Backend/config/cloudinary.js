@@ -1,0 +1,8 @@
+// config/cloudinary.js
+const cloudinary = require("cloudinary").v2
+
+cloudinary.config({
+  cloud_name: "your_name",
+  api_key: "your_key",
+  api_secret: "your_secret"
+})
